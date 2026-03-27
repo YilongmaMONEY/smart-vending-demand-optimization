@@ -1,0 +1,121 @@
+{
+  "seed": 42,
+  "distribution": {
+    "type": "zero_inflated_negative_binomial_gamma_poisson",
+    "dispersion_k": 2.4,
+    "lambda_min": 0.03,
+    "lambda_max": 25.0
+  },
+  "gate": {
+    "intercept": -1.95,
+    "location_type": {
+      "office": -0.2,
+      "university": 0.1,
+      "hospital": 0.02,
+      "hotel": -0.08,
+      "gym": -0.1,
+      "mall": 0.28,
+      "airport": 0.38
+    },
+    "timeslot": {
+      "morning": 0.12,
+      "midday": 0.18,
+      "evening": 0.15,
+      "night": -0.32
+    },
+    "weekend": 0.07,
+    "temp_c": 0.008,
+    "precipitation_mm": -0.03,
+    "price_effect": -0.19,
+    "healthy_score": 0.15,
+    "exotic_flag": 0.1,
+    "caffeine_flag": 0.08
+  },
+  "lambda": {
+    "intercept": -1.2,
+    "location_type": {
+      "office": -0.16,
+      "university": 0.06,
+      "hospital": -0.04,
+      "hotel": -0.1,
+      "gym": -0.06,
+      "mall": 0.25,
+      "airport": 0.37
+    },
+    "timeslot": {
+      "morning": 0.12,
+      "midday": 0.16,
+      "evening": 0.22,
+      "night": -0.28
+    },
+    "weekend": 0.1,
+    "month": {
+      "1": -0.02,
+      "2": -0.01,
+      "3": 0.0,
+      "4": 0.02,
+      "5": 0.03,
+      "6": 0.05,
+      "7": 0.06,
+      "8": 0.05,
+      "9": 0.03,
+      "10": 0.01,
+      "11": -0.01,
+      "12": 0.0
+    },
+    "temp_c": 0.012,
+    "precipitation_mm": -0.022,
+    "price_effect": -0.31,
+    "price_sensitivity_alpha": 0.9,
+    "healthy_score": 0.28,
+    "exotic_flag": 0.22,
+    "exotic_openness_alpha": 0.75,
+    "health_preference_alpha": 0.45,
+    "brand_niche": -0.05
+  },
+  "interactions": {
+    "gym_healthy": 0.35,
+    "gym_healthy_evening_extra": 0.2,
+    "university_instant_midday": 0.48,
+    "university_instant_evening": 0.56,
+    "hospital_low_sugar_weekday": 0.42,
+    "airport_caffeine_morning": 0.58,
+    "airport_caffeine_night": 0.68,
+    "airport_energy_morning": 0.5,
+    "airport_energy_night": 0.62,
+    "hotel_hot_drink_morning": 0.72,
+    "mall_candy_chips_evening": 0.62,
+    "mall_candy_chips_weekend_extra": 0.36,
+    "rainy_warm_food": 0.52,
+    "cold_day_hot_drink": 0.58,
+    "hot_day_cold_drinks": 0.47,
+    "exotic_location_bonus": {
+      "airport": 0.2,
+      "mall": 0.16,
+      "university": 0.14
+    }
+  },
+  "encodings": {
+    "footfall_map": {
+      "low": 0,
+      "med": 1,
+      "high": 2
+    },
+    "dwell_map": {
+      "short": 0,
+      "med": 1,
+      "long": 2
+    },
+    "timeslots": [
+      "morning",
+      "midday",
+      "evening",
+      "night"
+    ]
+  },
+  "date_range": {
+    "start": "2025-04-01",
+    "end": "2026-03-31"
+  },
+  "python_target": "3.11"
+}

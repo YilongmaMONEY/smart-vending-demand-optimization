@@ -1,0 +1,81 @@
+product_id,name,category,subcategory,exotic_flag,healthy_score,price_eur,caffeine_flag,warm_food_flag,sugar_level,brand_type,is_hot_drink,is_water,is_energy,salt_level
+P001,Still Water,drink,water,0,0.899,1.98,0,0,0.052,niche,0,1,0,0.028
+P002,Sparkling Water,drink,water,0,0.961,1.93,0,0,0.008,mainstream,0,1,0,0.018
+P003,Lemon Water,drink,water,0,0.968,1.06,0,0,0.027,mainstream,0,1,0,0.009
+P004,Mineral Water,drink,water,0,0.934,1.89,0,0,0.045,mainstream,0,1,0,0.014
+P005,Aqua Pure,drink,water,0,0.855,1.68,0,0,0.028,niche,0,1,0,0.002
+P006,Fresh Spring Water,drink,water,0,0.994,1.19,0,0,0.02,mainstream,0,1,0,0.015
+P007,Hydro Balance,drink,water,0,0.906,1.83,0,0,0.014,mainstream,0,1,0,0.027
+P008,Electro Water,drink,water,0,0.876,1.29,0,0,0.05,mainstream,0,1,0,0.032
+P009,Ramune Soda,drink,soda,1,0.255,2.68,1,0,0.606,niche,0,0,0,0.016
+P010,Yuzu Soda,drink,soda,1,0.249,2.35,0,0,0.832,niche,0,0,0,0.062
+P011,Cola Classic,drink,soda,0,0.084,2.45,0,0,0.817,mainstream,0,0,0,0.038
+P012,Cola Zero,drink,soda,0,0.218,2.11,0,0,0.672,niche,0,0,0,0.002
+P013,Orange Soda,drink,soda,0,0.12,2.34,1,0,0.573,mainstream,0,0,0,0.023
+P014,Lemon Lime Soda,drink,soda,0,0.249,1.64,1,0,0.713,niche,0,0,0,0.065
+P015,Ginger Soda,drink,soda,0,0.189,2.17,1,0,0.615,mainstream,0,0,0,0.04
+P016,Berry Soda,drink,soda,0,0.14,2.94,1,0,0.802,niche,0,0,0,0.029
+P017,Energy Blast,drink,energy,0,0.19,3.43,1,0,0.643,mainstream,0,0,1,0.078
+P018,Night Shift Energy,drink,energy,0,0.104,2.4,1,0,0.584,mainstream,0,0,1,0.072
+P019,Turbo Energy,drink,energy,0,0.166,3.44,1,0,0.612,mainstream,0,0,1,0.069
+P020,Active Power,drink,energy,0,0.175,2.83,1,0,0.754,niche,0,0,1,0.052
+P021,Pulse Energy,drink,energy,1,0.149,2.21,1,0,0.665,niche,0,0,1,0.012
+P022,Charge Up,drink,energy,0,0.084,3.18,1,0,0.874,mainstream,0,0,1,0.046
+P023,Americano,drink,coffee,1,0.563,2.47,1,0,0.34,niche,1,0,0,0.047
+P024,Cappuccino,drink,coffee,0,0.555,2.54,1,0,0.389,mainstream,1,0,0,0.028
+P025,Latte,drink,coffee,0,0.189,1.72,1,0,0.526,mainstream,1,0,0,0.054
+P026,Espresso Shot,drink,coffee,0,0.292,3.36,1,0,0.436,niche,0,0,0,0.044
+P027,Flat White,drink,coffee,0,0.195,2.34,1,0,0.38,mainstream,0,0,0,0.022
+P028,Mocha,drink,coffee,0,0.296,1.88,1,0,0.358,niche,0,0,0,0.015
+P029,Caramel Coffee,drink,coffee,0,0.577,2.68,1,0,0.562,mainstream,0,0,0,0.045
+P030,Matcha Drink,drink,tea,1,0.558,2.62,1,0,0.436,niche,1,0,0,0.033
+P031,Milk Tea,drink,tea,1,0.531,1.73,1,0,0.518,niche,0,0,0,0.012
+P032,Green Tea,drink,tea,0,0.7,2.25,1,0,0.487,mainstream,0,0,0,0.01
+P033,Black Tea,drink,tea,0,0.407,2.54,1,0,0.165,mainstream,1,0,0,0.007
+P034,Lemon Tea,drink,tea,0,0.5,2.89,0,0,0.452,niche,1,0,0,0.036
+P035,Lychee Juice,drink,juice,1,0.549,2.49,0,0,0.45,niche,0,0,0,0.024
+P036,Orange Juice,drink,juice,0,0.493,2.45,0,0,0.762,mainstream,0,0,0,0.001
+P037,Apple Juice,drink,juice,0,0.42,2.9,0,0,0.51,mainstream,0,0,0,0.048
+P038,Multivitamin Juice,drink,juice,0,0.584,2.74,0,0,0.692,niche,0,0,0,0.001
+P039,Mango Juice,drink,juice,0,0.466,2.4,0,0,0.565,mainstream,0,0,0,0.03
+P040,Berry Juice,drink,juice,0,0.537,2.18,0,0,0.513,mainstream,0,0,0,0.033
+P041,Spicy Seaweed,snack,chips,1,0.147,3.86,0,0,0.074,niche,0,0,0,0.848
+P042,Rice Crackers,snack,chips,1,0.108,1.51,0,0,0.035,niche,0,0,0,0.788
+P043,Salted Chips,snack,chips,0,0.164,2.0,0,0,0.053,niche,0,0,0,0.918
+P044,Paprika Chips,snack,chips,0,0.111,1.19,0,0,0.025,niche,0,0,0,0.572
+P045,BBQ Chips,snack,chips,0,0.264,4.06,0,0,0.111,mainstream,0,0,0,0.677
+P046,Sour Cream Chips,snack,chips,0,0.092,3.0,0,0,0.062,niche,0,0,0,0.645
+P047,Corn Chips,snack,chips,0,0.093,3.92,0,0,0.106,niche,0,0,0,0.76
+P048,Chocolate Bar,snack,bar,1,0.59,4.16,0,0,0.295,niche,0,0,0,0.345
+P049,Protein Bar,snack,bar,0,0.541,1.47,0,0,0.601,mainstream,0,0,0,0.275
+P050,Granola Bar,snack,bar,0,0.426,3.24,0,0,0.636,mainstream,0,0,0,0.212
+P051,Peanut Bar,snack,bar,0,0.276,2.29,0,0,0.465,niche,0,0,0,0.196
+P052,Coconut Bar,snack,bar,0,0.351,4.32,0,0,0.421,mainstream,0,0,0,0.29
+P053,Caramel Bar,snack,bar,0,0.412,3.28,0,0,0.398,mainstream,0,0,0,0.237
+P054,Oat Bar,snack,bar,0,0.433,1.71,0,0,0.535,mainstream,0,0,0,0.151
+P055,Almond Mix,snack,nuts,0,0.851,3.54,0,0,0.05,niche,0,0,0,0.507
+P056,Cashew Mix,snack,nuts,1,0.878,3.8,0,0,0.052,niche,0,0,0,0.679
+P057,Peanut Mix,snack,nuts,0,0.824,3.07,0,0,0.203,mainstream,0,0,0,0.673
+P058,Trail Mix,snack,nuts,1,0.766,3.0,0,0,0.059,niche,0,0,0,0.482
+P059,Roasted Nuts,snack,nuts,0,0.733,3.1,0,0,0.196,mainstream,0,0,0,0.6
+P060,Salted Almonds,snack,nuts,0,0.592,2.47,0,0,0.047,mainstream,0,0,0,0.244
+P061,Mochi,snack,candy,1,0.205,4.14,0,0,0.901,niche,0,0,0,0.05
+P062,Pocky-like Sticks,snack,candy,1,0.203,2.1,0,0,0.781,niche,0,0,0,0.055
+P063,Gummy Bears,snack,candy,0,0.08,3.55,0,0,0.981,mainstream,0,0,0,0.066
+P064,Fruit Candy,snack,candy,0,0.237,4.45,0,0,0.934,mainstream,0,0,0,0.072
+P065,Chocolate Bites,snack,candy,0,0.24,1.43,0,0,0.736,mainstream,0,0,0,0.128
+P066,Sour Candy,snack,candy,0,0.187,2.03,0,0,0.704,mainstream,0,0,0,0.068
+P067,Caramel Chews,snack,candy,0,0.138,1.39,0,0,0.791,mainstream,0,0,0,0.138
+P068,Instant Ramen Cup,snack,instant_meal,1,0.549,4.59,0,1,0.222,niche,0,0,0,0.592
+P069,Tomato Pasta Cup,snack,instant_meal,0,0.55,4.74,0,1,0.173,niche,0,0,0,0.775
+P070,Chicken Noodle Cup,snack,instant_meal,1,0.269,3.0,0,1,0.053,niche,0,0,0,0.838
+P071,Veggie Soup Cup,snack,instant_meal,0,0.423,4.01,0,1,0.028,niche,0,0,0,0.453
+P072,Curry Noodle Cup,snack,instant_meal,0,0.268,4.82,0,1,0.215,mainstream,0,0,0,0.479
+P073,Thai Noodle Cup,snack,instant_meal,0,0.438,2.81,0,1,0.213,niche,0,0,0,0.47
+P074,Butter Cookies,snack,cookie,0,0.281,3.57,0,0,0.765,niche,0,0,0,0.31
+P075,Chocolate Cookies,snack,cookie,0,0.153,1.19,0,0,0.805,mainstream,0,0,0,0.345
+P076,Oat Cookies,snack,cookie,0,0.091,1.32,0,0,0.892,niche,0,0,0,0.272
+P077,Vanilla Cookies,snack,cookie,0,0.345,3.0,0,0,0.679,mainstream,0,0,0,0.292
+P078,Double Choc Cookie,snack,cookie,0,0.335,3.27,0,0,0.601,mainstream,0,0,0,0.236
+P079,Hazelnut Cookie,snack,cookie,0,0.12,1.42,0,0,0.704,mainstream,0,0,0,0.189
+P080,Cinnamon Cookie,snack,cookie,0,0.155,3.22,0,0,0.602,mainstream,0,0,0,0.196

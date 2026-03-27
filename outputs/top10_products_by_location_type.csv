@@ -1,0 +1,71 @@
+location_type,product_id,name,sales_sum,rank
+airport,P031,Milk Tea,2436.0,1
+airport,P021,Pulse Energy,2322.0,2
+airport,P023,Americano,1819.0,3
+airport,P003,Lemon Water,1709.0,4
+airport,P030,Matcha Drink,1668.0,5
+airport,P006,Fresh Spring Water,1633.0,6
+airport,P042,Rice Crackers,1391.0,7
+airport,P008,Electro Water,1389.0,8
+airport,P025,Latte,1257.0,9
+airport,P009,Ramune Soda,1126.0,10
+gym,P003,Lemon Water,1003.0,1
+gym,P006,Fresh Spring Water,953.0,2
+gym,P008,Electro Water,773.0,3
+gym,P031,Milk Tea,626.0,4
+gym,P005,Aqua Pure,560.0,5
+gym,P007,Hydro Balance,538.0,6
+gym,P004,Mineral Water,509.0,7
+gym,P002,Sparkling Water,501.0,8
+gym,P001,Still Water,455.0,9
+gym,P049,Protein Bar,436.0,10
+hospital,P003,Lemon Water,1094.0,1
+hospital,P006,Fresh Spring Water,984.0,2
+hospital,P008,Electro Water,853.0,3
+hospital,P042,Rice Crackers,687.0,4
+hospital,P007,Hydro Balance,652.0,5
+hospital,P005,Aqua Pure,603.0,6
+hospital,P031,Milk Tea,571.0,7
+hospital,P002,Sparkling Water,568.0,8
+hospital,P044,Paprika Chips,542.0,9
+hospital,P004,Mineral Water,514.0,10
+hotel,P003,Lemon Water,594.0,1
+hotel,P006,Fresh Spring Water,548.0,2
+hotel,P008,Electro Water,501.0,3
+hotel,P023,Americano,500.0,4
+hotel,P031,Milk Tea,485.0,5
+hotel,P042,Rice Crackers,450.0,6
+hotel,P030,Matcha Drink,422.0,7
+hotel,P025,Latte,402.0,8
+hotel,P075,Chocolate Cookies,396.0,9
+hotel,P005,Aqua Pure,378.0,10
+mall,P042,Rice Crackers,1308.0,1
+mall,P003,Lemon Water,1197.0,2
+mall,P031,Milk Tea,1155.0,3
+mall,P006,Fresh Spring Water,1095.0,4
+mall,P062,Pocky-like Sticks,945.0,5
+mall,P008,Electro Water,937.0,6
+mall,P065,Chocolate Bites,923.0,7
+mall,P044,Paprika Chips,908.0,8
+mall,P067,Caramel Chews,855.0,9
+mall,P023,Americano,780.0,10
+office,P003,Lemon Water,477.0,1
+office,P006,Fresh Spring Water,467.0,2
+office,P031,Milk Tea,366.0,3
+office,P008,Electro Water,340.0,4
+office,P042,Rice Crackers,328.0,5
+office,P005,Aqua Pure,276.0,6
+office,P049,Protein Bar,270.0,7
+office,P075,Chocolate Cookies,256.0,8
+office,P044,Paprika Chips,251.0,9
+office,P076,Oat Cookies,246.0,10
+university,P003,Lemon Water,807.0,1
+university,P006,Fresh Spring Water,729.0,2
+university,P008,Electro Water,645.0,3
+university,P031,Milk Tea,644.0,4
+university,P042,Rice Crackers,596.0,5
+university,P075,Chocolate Cookies,430.0,6
+university,P049,Protein Bar,428.0,7
+university,P005,Aqua Pure,426.0,8
+university,P007,Hydro Balance,394.0,9
+university,P004,Mineral Water,392.0,10
